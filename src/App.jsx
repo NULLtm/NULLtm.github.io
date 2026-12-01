@@ -7,7 +7,7 @@ import portrait from './imgs/IMG_7719.jpg';
 
 const tabs = ['Profile', 'Research', 'Employment', 'Teaching', 'Courses', 'Goals', 'CV'];
 const birthDate = new Date(2003, 8, 24);
-const resumeUrl = process.env.PUBLIC_URL + '/resume.html';
+const resumeUrl = process.env.PUBLIC_URL + '/CV.pdf';
 
 const goals = [
   { label: 'Get an Internship', complete: true },
