@@ -141,10 +141,11 @@ export default function App() {
       </div>}
       {active === 'Research' && <div className='entries research'>
 <div className='block'>
-        <p className='subtitle'>Additional Communication Upper Bounds in Quantum Verification</p>
+        <p className='subtitle'><a href="https://arxiv.org/abs/2611.36843">Compiling Low-Magic Protocols to have Short Messages</a></p>
         <div className='line'></div>
-        <p className='sub'>Jun 2026 - Dec 2026</p>
-        <p>I did a project with a few friends under Chinmay Nirkhe regarding the communication complexity of quantum verification. We tackled QIP and QMA[k]. We proved upperbounds for QMA[k] and developed mathematics to understand how Cliffords affect the structure of QIP. Preprint to come!</p>
+        <p className='sub'>arXiv preprint · November 27, 2026</p>
+        <p>Owen Boseley, Darin Ershov, Anthony Mangus, Chinmay Nirkhe, and Toby Thornburg</p>
+        <p>How short can the messages in a quantum verification protocol be? For QMA[k], we show that the number of non-Clifford gates in the verifier’s circuit bounds how much communication the protocol needs. We obtain a similar result for QMAM and show that non-adaptive Clifford QIP can be solved in polynomial time.</p>
       </div>
         <div className='block'>
         <p className='subtitle'>Simple Proof Tools for Quantum Hardness of Approximation Results</p>
